@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Mahasiswa Agribisnis Digital</title>
+
+    <!-- Icon Web-->
+    <link rel="icon" type="image/x-icon" href="assets/logo.png">
+
+    <!-- Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+    <!-- Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>🌱 Agribisnis Digital</h2>
+
+            <ul id="navMenu">
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#portofolio">Portofolio</a></li>
+                <li><a href="#target">Target</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="darkModeBtn">🌙 Dark Mode</button>
+            
+                <div class="hamburger" id="hamburger"> ☰ </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" data-aos="zoom-in">
+        <img src="assets/NANDA.jpeg" alt="Foto Profil">
+
+        <h1>
+            <span class="wave">👋</span>
+            <span id="typing-text" data-aos="fade-up"></span>
+        </h1>
+        <p>
+            Mahasiswa S1 Agribisnis Digital Universitas Negeri Surabaya.
+        </p>
+
+        <button onclick="showMessage()" data-aos="fade-up" data-aos-delay="400">
+            Lihat Motivasi Saya
+        </button>
+    </section>
+
+    <section id="profil" class="container" data-aos="fade-right">
+        <h2>Profil Singkat</h2>
+
+        <p>
+            Saya merupakan lulusan SMK jurusan Rekayasa Perangkat Lunak (RPL)
+            yang memiliki minat pada teknologi, bisnis, dan inovasi digital.
+            Saat ini saya melanjutkan pendidikan di Program Studi S1 Agribisnis
+            Digital Universitas Negeri Surabaya (UNESA) untuk mengembangkan kemampuan dalam bidang
+            pertanian modern berbasis teknologi.
+        </p>
+    </section>
+
+    <section id="skill" class="container" data-aos="fade-right">
+        <h2>Skill yang Dimiliki</h2>
+
+        <div class="skill-container">
+            <!-- SKILL HTML -->
+            <div class="skill" data-aos="fade-right" data-aos-delay="100">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-html5"></i> HTML</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress html" data-width="90%"></div>
+                </div>
+            </div>
+
+            <!-- SKILL CSS -->
+            <div class="skill" data-aos="fade-right" data-aos-delay="200">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress css" data-width="85%"></div>
+                </div>
+            </div>
+            
+            <!-- SKILL JavaScript -->
+            <div class="skill" data-aos="fade-right" data-aos-delay="300">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                    <span>80%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress javascript" data-width="80%"></div>
+                </div>
+            </div>
+
+            <!-- SKILL Python -->
+             <div class="skill" data-aos="fade-right" data-aos-delay="400">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-python"></i> Python</span>
+                    <span>80%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress python" data-width="80%"></div>
+                </div>
+             </div>
+
+            <!-- SKILL PHP -->
+            <div class="skill" data-aos="fade-right" data-aos-delay="500">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-php"></i> PHP</span>
+                    <span>75%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress php" data-width="75%"></div>
+                </div>
+            </div>
+
+            <!-- SKILL MySQL -->
+            <div class="skill" data-aos="fade-right" data-aos-delay="600">
+                <div class="skill-info">
+                    <span><i class="fa-solid fa-database"></i> MySQL</span>
+                    <span>70%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress mysql" data-width="70%"></div>
+                </div>
+            </div>
+
+            <!-- SKILL Microsoft Office -->
+            <div class="skill" data-aos="fade-right" data-aos-delay="700">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-microsoft"></i> Microsoft Office</span>
+                    <span>95%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress office" data-width="95%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="portofolio" class="container" data-aos="zoom-in-up">
+        <h2>🚀 Project Portofolio</h2>
+
+        <div class="portofolio-grid">
+            <div class="portofolio-card" data-aos="flip-left" data-aos-delay="100">
+                <h3>🌱 Website Profil Agribisnis Digital</h3>
+
+                <p>Website profil untuk menampilkan informasi tentang agribisnis digital.</p>
+
+                <button class="portofolio-btn">Lihat Detail</button>
+            </div>
+
+            <div class="portofolio-card" data-aos="flip-left" data-aos-delay="200">
+                <h3>📊 Dashboard Analisis Data Pertanian</h3>
+                <p>Dashboard untuk menampilkan analisis data produksi dan pemasaran pertanian.</p>
+                <button class="portofolio-btn">Segera hadir</button>
+            </div>
+
+            <div class="portofolio-card" data-aos="flip-left" data-aos-delay="300">
+                <h3>🚜 Aplikasi Manajemen Pertanian</h3>
+                <p>Aplikasi untuk membantu petani mengelola usaha pertanian mereka secara digital.</p>
+                <button class="portofolio-btn">Segera hadir</button>
+            </div>
+
+            <div class="portofolio-card" data-aos="flip-left" data-aos-delay="400">
+                <h3>🌾 Website E-Commerce Pertanian</h3>
+                <p>Website untuk memudahkan perdagangan produk pertanian secara online.</p>
+                <button class="portofolio-btn">Segera hadir</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="target" class="container" data-aos="fade-left">
+        <h2>Target Selama Kuliah</h2>
+
+        <ul class="target-list">
+            <li>Memahami konsep Agribisnis Digital</li>
+            <li>Mengembangkan kemampuan analisis data</li>
+            <li>Membangun portofolio digital</li>
+            <li>Aktif dalam organisasi kampus</li>
+            <li>Mengikuti program magang industri</li>
+            <li>Membuat startup berbasis agritech</li>
+        </ul>
+    </section>
+
+    <section class="container" data-aos="fade-up">
+        <h2>Target Karier</h2>
+
+        <div class="career">
+            <div class="career-card" data-aos="fade-up" data-aos-delay="100">
+                <h3>Data Analyst Agribisnis</h3>
+                <p>Menganalisis data produksi dan pemasaran pertanian.</p>
+            </div>
+
+            <div class="career-card" data-aos="fade-up" data-aos-delay="200">
+                <h3>Business Analyst</h3>
+                <p>Membantu perusahaan mengambil keputusan berbasis data.</p>
+            </div>
+
+            <div class="career-card" data-aos="fade-up" data-aos-delay="300">
+                <h3>Agritech Entrepreneur</h3>
+                <p>Membangun bisnis digital di bidang pertanian.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="container" data-aos="fade-up">
+        <h2>Kontak</h2>
+
+        <p><i class="fa-solid fa-envelope"></i> Email : hijrahnanda433@gmail.com</p>
+        <p><i class="fa-brands fa-linkedin"></i> LinkedIn : linkedin.com/in/nandahijrahsaputra</p>
+        <p><i class="fa-brands fa-github"></i> GitHub : https://github.com/NandaHaes</p>
+    </section>
+
+    <footer>
+        <p>
+            © 2026 Nanda Hijrah Saputra |
+            Mahasiswa Agribisnis Digital
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+        duration: 1200,
+        once: true
+    });
+    </script>
+
+<script src="js/script.js"></script>
+</body>
+</html>

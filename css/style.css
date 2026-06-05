@@ -1,0 +1,954 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+
+body,
+header,
+footer,
+.card,
+.career-card,
+nav a,
+.container h2,
+.hero h1,
+#darkModeBtn {
+    transition:
+                background-color 0.3s ease,
+                color 0.5s ease,
+                box-shadow 0.5s ease,
+                border-color 0.5s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background:#f4f6f8;
+    color:#333;
+}
+
+header {
+    background:#2e7d32;
+    position: sticky;
+    top: 0;
+    padding:15px 50px;
+    z-index: 999;
+}
+
+nav {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2 {
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+nav h2:hover {
+    transform:scale(1.05);
+}
+
+nav ul {
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav li {
+    position:relative;
+}
+
+nav a{
+    position: relative;
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #d4ffd4;
+    transform:scale(1.05);
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: .3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav li::after {
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0%;
+    height:3px;
+    background:white;
+    border-radius:10px;
+    transition:0.4s ease;
+}
+
+nav li:hover::after {
+    width:100%;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.wave {
+    display: inline-block;
+    transform-origin: 70% 70%;
+    animation: wave-animation 2s infinite;
+    margin-right: 5px;
+}
+
+@keyframes wave-animation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    10% {
+        transform:rotate(14deg);
+    }
+
+    20% {
+        transform: rotate(-8deg);
+    }
+
+    30% {
+        transform: rotate(14deg);
+    }
+
+    40% {
+        transform: rotate(-4deg);
+    }
+
+    50% {
+        transform: rotate(10deg);
+    }
+
+    60% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display:none;
+    font-size:2rem;
+    color:white;
+    cursor:pointer;
+    user-select: none;
+    transition: 0.3s;
+}
+
+.hamburger:hover {
+    transform:scale(1.1);
+}
+
+#typing-text {
+    text-align: center;
+}
+
+#typing-text::after {
+    content: "|";
+    animation: blink .8s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+.hero{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #2e7d32;
+}
+
+.hero h1{
+    margin-top:20px;
+    color:#2e7d32;
+}
+
+.hero p {
+    max-width:700px;
+    margin:15px auto;
+}
+
+.hero button{
+    padding:10px 20px;
+    border:none;
+    background:#2e7d32;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.hero button:hover{
+    background:#1b5e20;
+}
+
+.swal2-popup {
+    border-radius: 20px !important;
+}
+
+/* Toggle Dark Mode Start*/
+
+#darkModeBtn {
+    padding:10px 15px;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+    background: white;
+    font-weight:bold;
+    transition:0.4s ease;
+}
+
+#darkModeBtn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dark-mode #darkModeBtn {
+    background: #333;
+    color: white;
+    transform:rotate(360deg);
+}
+
+.dark-mode {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+
+.dark-mode header {
+    background: #1b1b1b;
+}
+
+.dark-mode footer {
+    background: #1b1b1b;
+}
+
+.dark-mode .card, 
+.dark-mode .career-card {
+    background: #1b1b1b;
+    color: #e0e0e0;
+    box-shadow: 0 2px 10px rgba(255, 255, 255, 0.1);
+}
+
+.dark-mode .container h2, .dark-mode .hero h1 {
+    color: #2e7d32;
+}
+
+.dark-mode nav a {
+    color: #e0e0e0;
+}
+
+.dark-mode #darkModeBtn {
+    background: #333;
+    color: white;
+}
+
+.dark-popup {
+    border-radius: 20px !important;
+    border: 1px solid #333 !important;
+}
+
+.light-popup {
+    border-radius: 20px !important;
+}
+
+
+/* Toggle Dark Mode End */
+
+.container{
+    width: min(90%, 1200px);
+    margin:40px auto;
+    scroll-margin-top:100px;
+}
+
+.container h2{
+    margin-bottom:20px;
+    color:#2e7d32;
+}
+
+/* Skill Progress Bar*/
+.skill-container {
+    max-width: 1366px;
+    margin: auto;
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+
+.skill:hover .progress {
+    box-shadow: 0 0px 15px rgba(46, 125, 50, 0.8);
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 18px;
+    background: #ddd;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 50px;
+    transition: 1.5s ease;
+}
+
+.dark-mode .progress-bar {
+    background: #333;
+}
+
+/* Skill Value */
+.html {
+    width: 0%;
+    background: #e44d26;
+}
+
+.css {
+    width: 0%;
+    background: #264de4;
+}
+
+.javascript {
+    width: 0%;
+    background: #f0db4f;
+}
+
+.python {
+    width: 0;
+    background: #306998;
+}
+
+.php {
+    width: 0%;
+    background: #777bb4;
+}
+
+.mysql {
+    width: 0%;
+    background: #00758f;
+}
+
+.office {
+    width: 0%;
+    background: #0072c6;
+}
+
+/* Portofolio */
+.portofolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.portofolio-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portofolio-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.portofolio-card h3 {
+    margin-bottom: 15px;
+    color: #2e7d32;
+}
+
+.portofolio-card p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.portofolio-btn {
+    padding: 10px 15px;
+    border: none;
+    background: #2e7d32;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.portofolio-btn:hover {
+    background: #1b5e20;
+}
+
+.dark-mode .portofolio-card {
+    background: #1e1e1e;
+    color: #e0e0e0;
+}
+
+.dark-mode .portofolio-card h3 {
+    color: #81c784;
+}
+
+.dark-mode .portofolio-card p {
+    color: #e0e0e0;
+}
+
+.card{
+    background:white;
+    padding:15px 25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.target-list li{
+    margin-bottom:10px;
+    margin-left: 20px;
+}
+
+.career{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.career-card{
+    flex:1;
+    min-width:250px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* Sidebar */
+@media screen and (max-width: 1023px) {
+    .hamburger {
+        display: block;
+        z-index: 1001;
+    }
+
+    #darkModeBtn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #navMenu {
+        position: fixed;
+        top: 0;
+        right: -220px;
+        width: 220px;
+        height: 100vh;
+        background: #2e7d32;
+        padding-top: 80px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        transition: .35s ease;
+        z-index: 998;
+    }
+
+    #navMenu.active {
+        right: 0;
+    }
+
+    #navMenu li {
+        list-style: none;
+    }
+
+    #navMenu a {
+        font-size: 1rem;
+        color: white;
+        text-decoration: none;
+        display: block;
+        padding: 10px 20px;
+        transition: .3s;
+    }
+
+    #navMenu a:hover {
+        transform: translateX(8px);
+    }
+
+    .dark-mode #navMenu {
+        background: #1b1b1b;
+    }
+}
+
+/* Media Responsive Mobile HP Kecil*/
+@media screen and (min-width: 320px) and (max-width: 480px) {
+    header {
+        padding: 10px 10px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav h2 {
+        font-size: 0.7rem;
+    }
+
+    .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    #navMenu {
+        position: fixed;
+        top: 0;
+        right: -7rem;
+        width: 7rem;
+        height: 100vh;
+        background: #2e7d32;
+        padding-top: 80px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        transition: .35s ease;
+        z-index: 998;
+    }
+
+    #navMenu.active {
+        right: 0;
+    }
+
+    #navMenu li {
+        list-style: none;
+    }
+
+    #navMenu a {
+        font-size: 0.7rem;
+        color: white;
+        text-decoration: none;
+        display: block;
+        padding: 5px 20px;
+        transition: .3s;
+    }
+
+    #navMenu a:hover {
+        transform: translateX(8px);
+    }
+
+    .dark-mode #navMenu {
+        background: #1b1b1b;
+    }
+
+    .nav-actions.meu-open #darkModeBtn {
+        transform: translateX(-40px) scale(0.95);
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 0.8rem;
+    }
+    
+    #darkModeBtn {
+        padding: 1px 5px;
+        transition: 0.4s ease;
+        font-size: 0.6rem;
+    }
+
+    .hero {
+        padding: 20px 20px;
+    }
+
+    .hero h1 span {
+        font-size: 1rem;
+    }
+
+    .hero p {
+        font-size: 0.7rem;
+    }
+
+    .hero img {
+        width: 125px;
+        height: 125px;
+    }
+
+    .hero button {
+        font-size: 0.6rem;
+        padding: 10px 10px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .container h2 {
+        font-size: 1rem;
+    }
+
+    .container p {
+        font-size: 0.7rem;
+        line-height: 1.5;
+    }
+
+    .skill-info {
+        font-size: 0.5rem;
+    }
+
+    .progress-bar {
+        height: 10px;
+    }
+
+    .portofolio-card h3 {
+        font-size: 0.8rem;
+    }
+
+    .portofolio-card p {
+        font-size: 0.7rem;
+    }
+
+    .portofolio-btn {
+        font-size: 0.6rem;
+    }
+
+    #target ul li {
+        font-size: 0.7rem;
+        line-height: 0.8;
+    }
+
+    .career {
+        flex-direction: column;
+    }
+
+    .career-card {
+        width: 100%;
+    }
+
+    .career-card h3 {
+        font-size: 0.8rem;
+    }
+
+    .career-card p {
+        font-size: 0.7rem;
+    }
+
+    #kontak p {
+        font-size: 0.7rem;
+    }
+
+    footer {
+        font-size: 0.7rem;
+        padding: 10px;
+    }
+}
+
+/* Media Responsive Mobile HP Standar / Tablet Mini*/
+@media screen and (min-width: 481px) and (max-width: 767px) {
+    header {
+        padding: 15px 15px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav h2 {
+        font-size: 1.2rem;
+    }
+
+    .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    #navMenu {
+        position: fixed;
+        top: 0;
+        right: -8rem;
+        width: 8rem;
+        height: 100vh;
+        background: #2e7d32;
+        padding-top: 80px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        transition: .35s ease;
+        z-index: 998;
+    }
+
+    #navMenu.active {
+        right: 0;
+    }
+
+    #navMenu li {
+        list-style: none;
+    }
+
+    #navMenu a {
+        font-size: 1rem;
+        color: white;
+        text-decoration: none;
+        display: block;
+        padding: 5px 20px;
+        transition: .3s;
+    }
+
+    #navMenu a:hover {
+        transform: translateX(8px);
+    }
+
+    .dark-mode #navMenu {
+        background: #1b1b1b;
+    }
+
+    .nav-actions.meu-open #darkModeBtn {
+        transform: translateX(-40px) scale(0.95);
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 1.2rem;
+    }
+    
+    #darkModeBtn {
+        padding: 1px 5px;
+        transition: 0.4s ease;
+        font-size: 1rem;
+    }
+
+    .hero {
+        padding: 20px 20px;
+    }
+
+    .hero h1 span {
+        font-size: 1.3rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .hero img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .hero button {
+        font-size: 0.9rem;
+        padding: 10px 10px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .container h2 {
+        font-size: 1rem;
+    }
+
+    .container p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .skill-info {
+        font-size: 0.7rem;
+    }
+
+    .progress-bar {
+        height: 13px;
+    }
+
+    .portofolio-card h3 {
+        font-size: 1rem;
+    }
+
+    .portofolio-card p {
+        font-size: 0.9rem;
+    }
+
+    .portofolio-btn {
+        font-size: 0.8rem;
+    }
+
+    #target ul li {
+        font-size: 0.9rem;
+        line-height: 0.9;
+    }
+
+    .career {
+        flex-direction: column;
+    }
+
+    .career-card {
+        width: 100%;
+    }
+
+    .career-card h3 {
+        font-size: 1rem;
+    }
+
+    .career-card p {
+        font-size: 0.8rem;
+    }
+
+    #kontak p {
+        font-size: 0.8rem;
+    }
+
+    footer {
+        font-size: 0.8rem;
+        padding: 15px;
+    }
+}
+
+/* Media Responsive Mobile Tablet Standar */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    header {
+        padding: 15px 15px;
+    }
+
+    #navMenu {
+        position: fixed;
+        top: 0;
+        right: -12rem;
+        width: 12rem;
+        height: 100vh;
+        background: #2e7d32;
+        padding-top: 80px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        transition: .35s ease;
+        z-index: 998;
+    }
+
+    #navMenu.active {
+        right: 0;
+    }
+
+    #navMenu li {
+        list-style: none;
+    }
+
+    #navMenu a {
+        font-size: 1.3rem;
+        color: white;
+        text-decoration: none;
+        display: block;
+        padding: 5px 20px;
+        transition: .3s;
+    }
+
+    #navMenu a:hover {
+        transform: translateX(8px);
+    }
+
+    .dark-mode #navMenu {
+        background: #1b1b1b;
+    }
+
+    .nav-actions.meu-open #darkModeBtn {
+        transform: translateX(-40px) scale(0.95);
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 1.2rem;
+    }
+}
+
+/* Media Responsive Mobile Laptop */
+@media screen and (min-width: 1024px) and (max-width: 1439px) {
+    header {
+        padding: 15px 15px;
+    }
+    
+    nav h2 {
+        font-size: 1.4rem;
+    }
+   
+    .container {
+        width:min(85%, 1200px);
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Media Responsive Desktop */
+@media screen and (min-width: 1440px) {
+    header {
+        padding: 15px 15px;
+    }
+    
+    .container {
+       max-width: 1300px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+}
